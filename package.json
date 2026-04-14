@@ -1,0 +1,38 @@
+{
+  "name": "dibse-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Discord bot for extracting lecture meetings from HTML and creating scheduled events.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "register-commands": "tsx src/scripts/register-commands.ts",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Qaiji/DiBSE-Bot.git"
+  },
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Qaiji/DiBSE-Bot/issues"
+  },
+  "homepage": "https://github.com/Qaiji/DiBSE-Bot#readme",
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "discord.js": "^14.26.3",
+    "dotenv": "^17.4.2",
+    "luxon": "^3.7.2",
+    "pino": "^10.3.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.4"
+  }
+}
